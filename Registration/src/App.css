@@ -1,0 +1,315 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f7fc;
+overflow-x:hidden;
+}
+
+/* HOME PAGE */
+
+.home-main{
+display:flex;
+height:100vh;
+}
+
+/* LEFT PANEL */
+
+.left-panel{
+width:45%;
+background:#07142f;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+text-align:center;
+color:white;
+}
+
+.registration-image{
+width:300px;
+margin-bottom:25px;
+}
+
+.left-title{
+font-size:42px;
+margin-bottom:20px;
+font-weight:bold;
+}
+
+.left-text{
+font-size:20px;
+line-height:1.8;
+width:80%;
+color:#d7d7d7;
+}
+
+/* RIGHT PANEL */
+
+.right-panel{
+width:55%;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to right,#36d1dc,#5b86e5);
+}
+
+/* HOME CARD */
+
+.home-card{
+background:white;
+padding:60px;
+border-radius:25px;
+width:65%;
+text-align:center;
+box-shadow:0px 8px 25px rgba(0,0,0,0.2);
+}
+
+.home-card h1{
+font-size:45px;
+color:#1d3557;
+margin-bottom:15px;
+}
+
+.home-card p{
+font-size:20px;
+color:#666;
+margin-bottom:35px;
+}
+
+/* FEATURE BOX */
+
+.feature-box{
+display:flex;
+flex-direction:column;
+gap:18px;
+margin-bottom:40px;
+}
+
+.feature-card{
+background:#eef4ff;
+padding:18px;
+border-radius:12px;
+font-size:20px;
+font-weight:bold;
+color:#2c3e50;
+}
+
+/* BUTTONS */
+
+.btn-group{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.btn-group button{
+padding:15px 35px;
+border:none;
+border-radius:12px;
+background:#5b86e5;
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn-group button:hover{
+background:#3f6edb;
+transform:scale(1.05);
+}
+
+/* MAIN CONTAINER */
+
+.main-container{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+background:linear-gradient(to right,#36d1dc,#5b86e5);
+}
+
+/* CARD */
+
+.container{
+width:90%;
+max-width:1100px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0px 8px 25px rgba(0,0,0,0.2);
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+/* HEADING */
+
+.container h2{
+text-align:center;
+font-size:34px;
+color:#2c3e50;
+margin-bottom:20px;
+}
+
+/* INPUTS */
+
+.container input,
+.container select{
+padding:14px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+outline:none;
+transition:0.3s;
+}
+
+.container input:focus,
+.container select:focus{
+border-color:#5b86e5;
+box-shadow:0px 0px 8px rgba(91,134,229,0.5);
+}
+
+/* BUTTONS */
+
+.container button{
+padding:14px;
+background:#5b86e5;
+color:white;
+border:none;
+border-radius:10px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.container button:hover{
+background:#3f6edb;
+transform:scale(1.03);
+}
+
+/* STEP TEXT */
+
+.steps{
+text-align:center;
+font-size:18px;
+font-weight:bold;
+color:#555;
+}
+
+/* REVIEW DETAILS */
+
+.container p{
+font-size:16px;
+color:#333;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+overflow:hidden;
+border-radius:15px;
+}
+
+/* TABLE HEAD */
+
+table thead{
+background:#5b86e5;
+color:white;
+}
+
+table th{
+padding:18px;
+font-size:16px;
+text-transform:uppercase;
+}
+
+/* TABLE BODY */
+
+table td{
+padding:16px;
+text-align:center;
+border-bottom:1px solid #ddd;
+font-size:15px;
+}
+
+/* HOVER */
+
+table tbody tr:hover{
+background:#eef4ff;
+}
+
+/* TABLE BUTTON */
+
+table button{
+background:#5b86e5;
+padding:10px 16px;
+font-size:14px;
+border:none;
+border-radius:8px;
+color:white;
+cursor:pointer;
+}
+
+table button:hover{
+background:#3f6edb;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.home-main{
+flex-direction:column;
+height:auto;
+}
+
+.left-panel,
+.right-panel{
+width:100%;
+padding:40px 20px;
+}
+
+.home-card{
+width:90%;
+padding:40px 20px;
+}
+
+.home-card h1{
+font-size:32px;
+}
+
+.left-title{
+font-size:30px;
+}
+
+.left-text{
+width:95%;
+font-size:17px;
+}
+
+.container{
+width:95%;
+padding:20px;
+}
+
+table{
+display:block;
+overflow-x:auto;
+}
+
+.container h2{
+font-size:28px;
+}
+
+.btn-group{
+flex-direction:column;
+}
+
+}
